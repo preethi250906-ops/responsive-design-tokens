@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A mobile-first responsive dashboard demonstrating CSS design tokens, fluid layouts, and theme switching." />
+  <title>Nova Dashboard | Responsive Design Tokens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#overview"><span class="brand-mark">N</span><span>nova<span class="brand-muted">.studio</span></span></a>
+      <p class="nav-label">WORKSPACE</p>
+      <nav class="nav-list">
+        <a class="nav-link active" href="#overview"><span class="nav-icon">▦</span> Overview</a>
+        <a class="nav-link" href="#projects"><span class="nav-icon">▤</span> Projects <span class="nav-count">4</span></a>
+        <a class="nav-link" href="#activity"><span class="nav-icon">◷</span> Activity</a>
+        <a class="nav-link" href="#team"><span class="nav-icon">♧</span> Team</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-icon">✦</span><strong>Need a hand?</strong><p>Visit our help center for tips and guides.</p><a href="#help">Open help center ↗</a></div>
+        <div class="profile"><div class="avatar">PS</div><div><strong>Project Student</strong><small>Free workspace</small></div><span class="profile-dots">···</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar"><div class="breadcrumbs">Workspace <span>/</span> <strong>Overview</strong></div><div class="top-actions"><span class="date-label">Monday, December 28</span><button class="icon-button" aria-label="Notifications">♧<i></i></button><button class="avatar small-avatar" aria-label="Profile">PS</button></div></header>
+      <section class="welcome-row"><div><p class="eyebrow">YOUR WORKSPACE</p><h1>Good morning, there <span>✦</span></h1><p class="subheading">Here’s what’s happening with your projects today.</p></div><button class="primary-button" id="newProject">＋ <span>New project</span></button></section>
+
+      <section class="stats-grid" aria-label="Workspace statistics">
+        <article class="stat-card"><div class="stat-top"><span>Total projects</span><span class="stat-symbol violet">▦</span></div><strong class="stat-value">24</strong><p class="stat-change positive">↗ 12.5% <span>vs last month</span></p></article>
+        <article class="stat-card"><div class="stat-top"><span>Tasks completed</span><span class="stat-symbol mint">✓</span></div><strong class="stat-value">182</strong><p class="stat-change positive">↗ 8.2% <span>vs last month</span></p></article>
+        <article class="stat-card"><div class="stat-top"><span>In progress</span><span class="stat-symbol amber">◷</span></div><strong class="stat-value">12</strong><p class="stat-change neutral">→ 2.4% <span>vs last month</span></p></article>
+        <article class="stat-card"><div class="stat-top"><span>Team members</span><span class="stat-symbol blue">♧</span></div><strong class="stat-value">08</strong><p class="stat-change positive">↗ 2 new <span>this month</span></p></article>
+      </section>
+
+      <section class="content-grid" id="projects">
+        <article class="panel project-panel"><div class="panel-heading"><div><h2>Recent projects</h2><p>Keep track of your team's work</p></div><a href="#projects" class="text-link">View all ↗</a></div>
+          <div class="project-list">
+            <div class="project-row"><div class="project-logo logo-purple">✳</div><div class="project-info"><strong>Website redesign</strong><small>Updated 2 hours ago</small></div><div class="progress-wrap"><div class="progress-label"><span>Progress</span><b>78%</b></div><div class="progress"><span style="width:78%"></span></div></div><span class="status in-progress">In progress</span></div>
+            <div class="project-row"><div class="project-logo logo-orange">◈</div><div class="project-info"><strong>Mobile application</strong><small>Updated yesterday</small></div><div class="progress-wrap"><div class="progress-label"><span>Progress</span><b>46%</b></div><div class="progress"><span style="width:46%"></span></div></div><span class="status review">In review</span></div>
+            <div class="project-row"><div class="project-logo logo-green">⌘</div><div class="project-info"><strong>Brand identity</strong><small>Updated Dec 24, 2026</small></div><div class="progress-wrap"><div class="progress-label"><span>Progress</span><b>100%</b></div><div class="progress"><span style="width:100%"></span></div></div><span class="status completed">Completed</span></div>
+            <div class="project-row"><div class="project-logo logo-blue">✧</div><div class="project-info"><strong>Marketing campaign</strong><small>Updated Dec 22, 2026</small></div><div class="progress-wrap"><div class="progress-label"><span>Progress</span><b>32%</b></div><div class="progress"><span style="width:32%"></span></div></div><span class="status in-progress">In progress</span></div>
+          </div>
+        </article>
+        <article class="panel activity-panel" id="activity"><div class="panel-heading"><div><h2>Recent activity</h2><p>Latest team updates</p></div><button class="more-button" aria-label="More options">···</button></div>
+          <div class="activity-list"><div class="activity-item"><div class="activity-avatar purple-bg">AM</div><div><p><strong>Alex Morgan</strong> completed a task in <b>Website redesign</b></p><small>10 minutes ago</small></div></div><div class="activity-item"><div class="activity-avatar orange-bg">JD</div><div><p><strong>Jamie Doe</strong> added a new comment</p><small>1 hour ago</small></div></div><div class="activity-item"><div class="activity-avatar green-bg">SK</div><div><p><strong>Sam Kim</strong> created <b>Brand identity</b></p><small>Yesterday</small></div></div><div class="activity-item"><div class="activity-avatar blue-bg">RL</div><div><p><strong>Riley Lee</strong> joined the workspace</p><small>2 days ago</small></div></div></div>
+        </article>
+      </section>
+      <footer class="footer"><span>© 2026 Nova Studio</span><span>Designed with care <b>✦</b></span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite">Your new project space is ready to set up.</div>
+  <script src="script.js"></script>
+</body>
+</html>
